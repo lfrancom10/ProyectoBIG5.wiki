@@ -1,8 +1,8 @@
 Proyecto 1 - Inteligencia de negocios - Universidad de los andes - 
 
-[Enlace al Informe del Proyecto 1, Etapa 1](ruta/al/archivo/Informe_Proyecto1_Etapa1.docx)
+[Enlace al Informe del Proyecto 1, Etapa 1](https://github.com/lfrancom10/ProyectoBIG5/blob/main/Proyecto1/data/Proyecto1Etapa1Documento.pdf)
 
-[Repositorio de Código en GitHub](enlace/a/tu/repositorio)
+[Repositorio de Código en GitHub](https://github.com/lfrancom10/ProyectoBIG5/tree/main/Proyecto1)
 
-[Datos de prueba etiquetados por el modelo en formato CSV](enlace/a/tu/repositorio)
+[Datos de prueba etiquetados por el modelo en formato CSV](https://github.com/lfrancom10/ProyectoBIG5/blob/main/Proyecto1/data/resultados_prediccion_cat_345.csv)
 
