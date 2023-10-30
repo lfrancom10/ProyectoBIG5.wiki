@@ -6,3 +6,5 @@ Proyecto 1 - Inteligencia de negocios - Universidad de los andes -
 
 [Datos de prueba etiquetados por el modelo en formato CSV](https://github.com/lfrancom10/ProyectoBIG5/blob/main/Proyecto1/data/resultados_prediccion_cat_345.csv)
 
+[Enlace al Informe del Proyecto 1, Etapa 2 (Rama ProyectoTerminado)](https://github.com/jf-garciam1/Lab-BI/tree/ProyectoTerminado/Proyecto1)
+
